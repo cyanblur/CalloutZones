@@ -18,7 +18,7 @@ namespace CalloutZones
         public const string PluginGUID = PluginAuthor + "." + PluginName;
         public const string PluginAuthor = "cyanblur";
         public const string PluginName = "CalloutZones";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.1.0";
 
         private const int MaxNodeDistance = 20;
 
