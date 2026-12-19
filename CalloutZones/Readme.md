@@ -4,8 +4,10 @@
 
 Names zones within each map and displays them in UI when entered, or in chat when pinged.
 
-The intent is to standardize callouts in streaming settings, multiplayer, and competitive play.
+Options are available for replacing the username on pings with the zone name in both single player and multiplayer. Do not use if you value seeing who pinged more.
+
+The intent is to standardize callouts when streaming, playing multiplayer, and competitive play.
 
 <img src="https://github.com/cyanblur/CalloutZones/blob/master/CalloutZones/ThunderstoreContent/PingDemo.png?raw=true"/>
 
-Note: Zone definitions are subject to change. Feedback on zones is being collected in collaboration with RiskOfResources.
+Zone definitions are collected in collaboration with RiskOfResources.
